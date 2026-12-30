@@ -1,0 +1,8 @@
+{
+  "filename": "FDb.UCSC.snp137common.hg19_1.0.0.tar.gz",
+  "maintainer": "Tim Triche, Jr. <tim.triche@gmail.com>",
+  "package": "FDb.UCSC.snp137common.hg19",
+  "source_ver": "src/contrib/FDb.UCSC.snp137common.hg19_1.0.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/FDb.UCSC.snp137common.hg19_1.0.0.tar.gz",
+  "version": "1.0.0"
+}
